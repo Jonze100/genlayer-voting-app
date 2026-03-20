@@ -49,7 +49,7 @@
 
       <div class="footer">
         <p class="contract-addr">Contract: {{ contractAddress }}</p>
-        <p class="powered">Powered by GenLayer — AI-native blockchain</p>
+        <p class="powered">Built by Jonze100 | Powered by GenLayer — AI-native blockchain</p>
       </div>
     </div>
   </div>
