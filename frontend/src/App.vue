@@ -59,7 +59,7 @@
 import { ref, computed, onMounted } from 'vue'
 
 const contractAddress = import.meta.env.VITE_CONTRACT_ADDRESS
-const RPC = 'http://localhost:8080/api'
+const RPC = 'https://studio.genlayer.com/api'
 
 const reason = ref('')
 const status = ref('')
