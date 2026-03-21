@@ -44,7 +44,7 @@
           </div>
         </div>
         <div :class="['winner', winnerClass]">{{ results.current_winner }}</div>
-        <button class="refresh-btn" @click="fetchResults">REFRESH RESULTS</button>
+        <button class="refresh-btn" @click.prevent="fetchResults">REFRESH RESULTS</button>
       </div>
 
       <div class="footer">
